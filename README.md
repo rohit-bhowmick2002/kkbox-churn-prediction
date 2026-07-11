@@ -347,25 +347,19 @@ cd app && streamlit run app.py
 
 ## 👤 Author
 
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/yourusername">
-<img src="https://avatars.githubusercontent.com/u/yourusername" width="100" height="100" style="border-radius:50%">
-</a>
-<br>
-<strong>Your Name</strong>
-<br>
+<div align="center">
+
+### Rohit Bhowmick
+
 Data Scientist | ML Engineer
-</td>
-</tr>
-</table>
 
-### Connect With Me
+<p>
+  <a href="mailto:rohitbhowmick817@gmail.com"><img src="https://img.shields.io/badge/Email-rohitbhowmick817%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rohit-bhowmick"><img src="https://img.shields.io/badge/LinkedIn-Rohit%20Bhowmick-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/rohit-bhowmick2002"><img src="https://img.shields.io/badge/GitHub-rohit--bhowmick2002-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/rohit-bhowmick/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/rohit-bhowmick2002)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](rohitbhowmick817@gmail.com)
+</div>
 
 ---
 
