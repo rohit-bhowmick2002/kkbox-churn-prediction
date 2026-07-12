@@ -384,4 +384,4 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) for deta
 
 ---
 
-**Built with ❤️ | Data Science Portfolio Project | 2024**
+**Built with ❤️ | Data Science Portfolio Project | 2026**
